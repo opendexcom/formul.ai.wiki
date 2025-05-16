@@ -81,3 +81,9 @@ It is composed of several main components:
 - **Database**: PostgreSQL
 - **Containerization**: Docker, Docker Compose
 - **Testing**: JUnit, pytest, React Testing Library (planned)
+
+## 6. Authorization service (planned) 
+
+- [Auth overview](https://github.com/opendexcom/formul.ai/wiki/%F0%9F%94%90-Authentication-&-Authorization-Architecture-for-formul.ai)
+- [Frontend auth description](https://github.com/opendexcom/formul.ai/wiki/%F0%9F%8E%AF-Frontend-Authentication-Integration-%E2%80%93-formul.ai)
+
